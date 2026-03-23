@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SingleResponsibilityPrinciple")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+becde9c3226614633d12f8e292fcafec0d559c3c")]
 [assembly: System.Reflection.AssemblyProductAttribute("SingleResponsibilityPrinciple")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SingleResponsibilityPrinciple")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

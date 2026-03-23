@@ -11,4 +11,4 @@ ReadOnlyUser readOnlyUser = new ReadOnlyUser();
 readOnlyUser.ReadDocument(1);
 //readOnlyUser.CreateDocument(); //Compile Time Error because method doesn't exist
 
-Console.ReadLine();
+Console.ReadKey();
