@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="InterfaceSegregationPrinciple/InterfaceSegregationPrinciple.csproj" />
+  <Project Path="LSP/LiskovSubstitutionPrinciple.csproj" />
+  <Project Path="OpenClosedPrinciple/OpenClosedPrinciple.csproj" />
+  <Project Path="SingleResponsibilityPrinciple/SingleResponsibilityPrinciple.csproj" />
+</Solution>
