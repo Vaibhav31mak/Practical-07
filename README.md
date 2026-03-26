@@ -1,6 +1,8 @@
 # SOLID Principles - C# Console Application
 
 This project demonstrates all **SOLID principles** using simple C# console programs.
+Each principle is done in different project following proper readability and separation of concerns with properly refactored code and added summaries for each methods as well.
+Proper comments are added as well for proper explanation of code.
 
 ---
 
