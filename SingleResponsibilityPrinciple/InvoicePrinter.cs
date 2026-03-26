@@ -3,8 +3,11 @@
 // This is the class for printing as its single responsibility
 public class InvoicePrinter
 {
-    // Print - Method prints invoice calculation
-    // Return Type - Void
+    /// <summary>
+    /// Prints the Invoice with specified amount.
+    /// Return Type: void.
+    /// </summary>
+    /// <param name="invoice">The invoice with the amount to be printed.</param>
     public void Print(Invoice invoice)
     {
         Console.WriteLine($"Amount: {invoice.Amount}");

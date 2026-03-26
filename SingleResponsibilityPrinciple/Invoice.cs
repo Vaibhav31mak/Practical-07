@@ -8,10 +8,12 @@ public class Invoice
     {
         this.Amount = amount;
     }
+    /// <summary>
+    /// Calculates tax by adding 18% GST.
+    /// Return Type: void.
+    /// </summary>
     public decimal CalculateTax()
     {
-        // CalculateTax() - Tax for Invoice
-        // Return Type - Decimal
         return Amount * 0.18m;
     }
 }

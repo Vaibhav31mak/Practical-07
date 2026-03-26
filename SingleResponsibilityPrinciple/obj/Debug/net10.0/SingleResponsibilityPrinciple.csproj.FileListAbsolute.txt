@@ -12,3 +12,4 @@ C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\SingleResponsibilityPrinc
 C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\SingleResponsibilityPrinciple\obj\Debug\net10.0\SingleResponsibilityPrinciple.pdb
 C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\SingleResponsibilityPrinciple\obj\Debug\net10.0\SingleResponsibilityPrinciple.genruntimeconfig.cache
 C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\SingleResponsibilityPrinciple\obj\Debug\net10.0\ref\SingleResponsibilityPrinciple.dll
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\SingleResponsibilityPrinciple\obj\Debug\net10.0\SingleResponsibilityPrinciple.sourcelink.json

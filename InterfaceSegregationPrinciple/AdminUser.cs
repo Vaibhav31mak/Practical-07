@@ -1,5 +1,6 @@
 ﻿namespace InterfaceSegregationPrinciple;
 
+// As this is abstraction, the summaries for methods specified in respective interfaces.
 public class AdminUser : IReadDocument, ICreateDocument, IUpdateDocument, IDeleteDocument
 {
     public void CreateDocument(string content)

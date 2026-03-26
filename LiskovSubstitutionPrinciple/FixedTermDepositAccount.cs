@@ -1,9 +1,14 @@
-﻿namespace LSP;
+﻿namespace LiskovSubstitutionPrinciple;
 
 public class FixedTermDepositAccount : BankAccount
 {
-    // termEnded as boolean property
-    private bool termEnded = false;
+    // termEnded as boolean property to check the term of FD for SIMPLICITY only.
+    // Readonly property to it as its readable property only.
+    private readonly bool termEnded = false;
+    /// <summary>
+    /// Withdraw the specified amount from the account balance.
+    /// </summary>
+    /// <param name="amount">The amount to be deducted from the balance only if term has been ended.</param>
     public override void Withdraw(double amount)
     {
         if (!termEnded)
