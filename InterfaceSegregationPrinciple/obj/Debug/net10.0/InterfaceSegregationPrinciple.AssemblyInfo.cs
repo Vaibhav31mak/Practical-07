@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InterfaceSegregationPrinciple")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cdc185646b8a42b7ce3da90b67022f37d4d59f68")]
 [assembly: System.Reflection.AssemblyProductAttribute("InterfaceSegregationPrinciple")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InterfaceSegregationPrinciple")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

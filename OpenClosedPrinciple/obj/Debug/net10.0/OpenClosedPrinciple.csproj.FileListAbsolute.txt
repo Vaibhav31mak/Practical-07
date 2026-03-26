@@ -12,3 +12,4 @@ C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\OpenClosedPrinciple\obj\D
 C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\OpenClosedPrinciple\obj\Debug\net10.0\OpenClosedPrinciple.pdb
 C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\OpenClosedPrinciple\obj\Debug\net10.0\OpenClosedPrinciple.genruntimeconfig.cache
 C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\OpenClosedPrinciple\obj\Debug\net10.0\ref\OpenClosedPrinciple.dll
+C:\Users\vaibhav.makwana\source\repos\LMS\Practical-07\OpenClosedPrinciple\obj\Debug\net10.0\OpenClosedPrinciple.sourcelink.json

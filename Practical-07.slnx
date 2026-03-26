@@ -1,6 +1,10 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="DependencyInversionPrinciple/DependencyInversionPrinciple.csproj" />
   <Project Path="InterfaceSegregationPrinciple/InterfaceSegregationPrinciple.csproj" />
-  <Project Path="LSP/LiskovSubstitutionPrinciple.csproj" />
+  <Project Path="LiskovSubstitutionPrinciple/LiskovSubstitutionPrinciple.csproj" />
   <Project Path="OpenClosedPrinciple/OpenClosedPrinciple.csproj" />
   <Project Path="SingleResponsibilityPrinciple/SingleResponsibilityPrinciple.csproj" />
 </Solution>
